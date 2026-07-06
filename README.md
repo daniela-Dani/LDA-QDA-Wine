@@ -56,7 +56,7 @@ wine = load_wine()
 ## Archivos del repositorio
 
 - `LDA_QDA_Wine.ipynb` → Notebook desarrollado en Google Colab.
-- `Informe_LDA_QDA.pdf` → Informe técnico del proyecto.
+- `U4_S14-Tarea - Investigación Análisis Discriminante (LDA y QDA).pdf` → Informe técnico del proyecto.
 - `README.md` → Descripción del proyecto e instrucciones de ejecución.
 
 ---
